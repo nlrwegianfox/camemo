@@ -1,7 +1,7 @@
 # camemo
 Light Notetaking app. 
 
-Let’s be honest: Carassius auratus (the humble goldfish) has roughly the same memory span as the creator of this app.
+Let’s be honest: The creator of this app has roughly the same memory span as the Carassius auratus (the humble goldfish)
 
 Ideas flash by like lightning—brilliant sparks that vanish before you can blink. That TV show your grandma whispered about? The one that totally might flipped your perception of her forever? Gone. Poof.
 
