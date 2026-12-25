@@ -1,0 +1,16 @@
+# Rename this file as harbour-camemo.changes to include changelog
+# entries in your RPM file.
+#
+# Add new changelog entries following the format below.
+# Add newest entries to the top of the list.
+# Separate entries from eachother with a blank line.
+
+* Fri Dec 25 2026 nlrwegianfox <din-epost@epost.no> 0.9.7-1
+- Security: note file access is now confined to ~/Documents/notes with path validation
+- Config, trash and log moved to ~/.local/share/harbour-camemo for Sailjail compatibility
+- Fixed deleted active notebook being recreated on refresh
+- Added delete_notebook for proper notebook deletion and an About page
+- Updated packaging for Jolla Store (Harbour) compliance
+
+* Thu Dec 24 2026 nlrwegianfox <din-epost@epost.no> 0.9.6.1-1
+- Initial packaging for Jolla Store (Harbour) compliance
